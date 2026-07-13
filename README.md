@@ -14,7 +14,6 @@
 👨🏻‍💻 Programming:
 
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![1C](https://img.shields.io/badge/1C-%23FFD700.svg?style=for-the-badge&logo=1C&logoColor=black)
 <br>
 ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
