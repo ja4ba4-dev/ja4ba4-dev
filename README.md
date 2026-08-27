@@ -79,7 +79,8 @@
 
 <div align="center">
   
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ja4ba4-dev&theme=tokyo-night&hide_border=true&area=true)
+![GitHub Contributions](https://github.pumbas.net/api/contributions/ja4ba4-dev)
+
 ![Profile Views](https://komarev.com/ghpvc/?username=ja4ba4-dev&color=blue&style=for-the-badge)
 
 </div>
